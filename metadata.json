@@ -1,0 +1,6 @@
+{
+  "name": "Makeover by Sonali",
+  "description": "Premium bridal makeup, hair, nail artistry, and beauty academy studio in Khandari, Agra. Book a bridal or occasion consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
